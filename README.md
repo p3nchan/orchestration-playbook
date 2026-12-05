@@ -4,6 +4,8 @@
 
 # Orchestration Playbook
 
+> **Moved.** These patterns, guides and templates now live in [cc-orchestrator](https://github.com/p3nchan/cc-orchestrator), which is kept up to date and adds a working Claude Code → Codex example. This repo stays as it was in April 2026 and won't be updated.
+
 > **🐧 中文網頁版** — [penchan.co/ai/orchestration-playbook](https://penchan.co/ai/orchestration-playbook/)
 
 **Battle-tested patterns for running multi-agent AI systems in production.** Not theory. Not a framework. Operational patterns from months of running 5+ agents across multiple models, distilled into reusable practices.
